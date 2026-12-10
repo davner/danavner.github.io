@@ -1,12 +1,21 @@
 {
   "seasons": [
     {
+      "key": "ch8-s1",
+      "chapter": "Chapter 8",
+      "season": "Season 1",
+      "start": "2026-12-05",
+      "backendValue": 44,
+      "main": null
+    },
+    {
       "key": "ch7-s5",
       "chapter": "Chapter 7",
       "season": "Season 5",
       "start": "2026-11-01",
       "backendValue": 43,
-      "main": null
+      "main": null,
+      "end": "2026-12-05"
     },
     {
       "key": "ch7-s4",

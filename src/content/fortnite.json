@@ -1,25 +1,25 @@
 {
   "name": "danwiththeyams",
   "accountId": "c8d91b5d775c424faaca60ccb06765b6",
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-10",
   "lifetime": {
     "overall": {
-      "matches": 4117,
+      "matches": 4120,
       "wins": 1158,
-      "kills": 20046,
-      "deaths": 2959,
-      "kd": 6.78,
+      "kills": 20054,
+      "deaths": 2962,
+      "kd": 6.77,
       "winRate": 28.1,
       "killsPerMatch": 4.87,
       "top3": 1619,
-      "top5": 353,
+      "top5": 354,
       "top6": 2008,
       "top10": 10,
-      "top12": 430,
+      "top12": 431,
       "top25": 16,
-      "minutesPlayed": 53504,
-      "score": 1655131,
-      "playersOutlived": 257256
+      "minutesPlayed": 53527,
+      "score": 1655854,
+      "playersOutlived": 257407
     },
     "solo": {
       "matches": 36,
@@ -40,22 +40,22 @@
       "playersOutlived": 1724
     },
     "duo": {
-      "matches": 658,
+      "matches": 661,
       "wins": 123,
-      "kills": 2714,
-      "deaths": 535,
-      "kd": 5.07,
-      "winRate": 18.7,
-      "killsPerMatch": 4.13,
+      "kills": 2722,
+      "deaths": 538,
+      "kd": 5.06,
+      "winRate": 18.6,
+      "killsPerMatch": 4.12,
       "top3": 0,
-      "top5": 353,
+      "top5": 354,
       "top6": 0,
       "top10": 0,
-      "top12": 430,
+      "top12": 431,
       "top25": 0,
-      "minutesPlayed": 8775,
-      "score": 245551,
-      "playersOutlived": 45648
+      "minutesPlayed": 8798,
+      "score": 246274,
+      "playersOutlived": 45799
     },
     "trio": null,
     "squad": {
@@ -78,6 +78,53 @@
     }
   },
   "seasons": [
+    {
+      "key": "ch8-s1",
+      "first": "2026-12-05",
+      "fetched": "2026-12-10",
+      "source": "fortnite-api",
+      "stats": {
+        "overall": {
+          "matches": 3,
+          "wins": 0,
+          "kills": 8,
+          "deaths": 3,
+          "kd": 2.67,
+          "winRate": 0,
+          "killsPerMatch": 2.67,
+          "top3": 0,
+          "top5": 1,
+          "top6": 0,
+          "top10": 0,
+          "top12": 1,
+          "top25": 0,
+          "minutesPlayed": 23,
+          "score": 723,
+          "playersOutlived": 151
+        },
+        "solo": null,
+        "duo": {
+          "matches": 3,
+          "wins": 0,
+          "kills": 8,
+          "deaths": 3,
+          "kd": 2.67,
+          "winRate": 0,
+          "killsPerMatch": 2.67,
+          "top3": 0,
+          "top5": 1,
+          "top6": 0,
+          "top10": 0,
+          "top12": 1,
+          "top25": 0,
+          "minutesPlayed": 23,
+          "score": 723,
+          "playersOutlived": 151
+        },
+        "trio": null,
+        "squad": null
+      }
+    },
     {
       "key": "ch7-s5",
       "first": "2026-11-01",

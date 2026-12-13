@@ -1,10 +1,10 @@
 {
   "user": "dnafam",
   "url": "https://www.discogs.com/user/dnafam/collection",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "value": {
-    "minimum": "$1,645.52",
-    "median": "$2,493.16",
+    "minimum": "$1,645.06",
+    "median": "$2,488.95",
     "maximum": "$3,971.13"
   },
   "owners": [

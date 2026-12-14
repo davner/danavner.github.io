@@ -1,11 +1,11 @@
 {
   "user": "dnafam",
   "url": "https://www.discogs.com/user/dnafam/collection",
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-14",
   "value": {
     "minimum": "$1,645.06",
-    "median": "$2,488.95",
-    "maximum": "$3,971.13"
+    "median": "$2,489.55",
+    "maximum": "$3,969.01"
   },
   "owners": [
     {
@@ -934,7 +934,7 @@
       "label": "ABKCO",
       "catno": "2235-1",
       "format": "LP",
-      "variant": "Blue And Green Splatter",
+      "variant": "Blue And Green Splatter On Clear",
       "genres": [
         "Rock",
         "Stage & Screen"

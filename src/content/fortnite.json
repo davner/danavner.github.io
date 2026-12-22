@@ -1,7 +1,7 @@
 {
   "name": "danwiththeyams",
   "accountId": "c8d91b5d775c424faaca60ccb06765b6",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "lifetime": {
     "overall": {
       "matches": 4126,
@@ -81,7 +81,7 @@
     {
       "key": "ch8-s1",
       "first": "2026-12-05",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-22",
       "source": "fortnite-api",
       "stats": {
         "overall": {
